@@ -54,7 +54,6 @@ class Ahmed:
 <div align="center">
 
 <img height="170" src="https://github-stats-extended.vercel.app/api?username=ahmed-faroukk&show_icons=true&theme=vue&include_all_commits=true" alt="GitHub stats" />
-<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ahmed-faroukk&layout=compact&theme=vue" alt="Top languages" />
 
 <br/>
 
