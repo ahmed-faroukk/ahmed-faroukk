@@ -1,32 +1,73 @@
+<div align="center">
 
-<h3 align="left">Hi there 👋</h3>
-<h3 align="center"></h3>
+# Hi there, I'm Ahmed Farouk
 
+## Software Engineer | 3+ Years of Experience
 
-# About me 
+### Python & Django Backend | Native Android Frontend
 
- ◾ A passionate Self-taught Software<br>
- ◾ Currently Mobile developer at Ertaqy
- 
- :speech_balloon: Ask me about (Android, Kotlin, Java) 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Software+Engineer+%7C+3%2B+Years;Backend%3A+Python+%26+Django;Frontend%3A+Native+Android;I+love+Python+automation)](https://github.com/ahmed-faroukk)
 
- 
-<a href="https://twitter.com/https://twitter.com/ahmedfaarouk" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="https://twitter.com/ahmedfaarouk" height="20" width="20" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/ahmed-farouk-2b1899204/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/ahmed-farouk-2b1899204/" height="20" width="20" /></a>
-<br>
-<br>
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ahmed-faroukk&theme=vue&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmed-faroukk&theme=vue&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-farouk-2b1899204/)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/ahmedfaarouk)
+
+![Total Stars](https://img.shields.io/badge/dynamic/json?logo=github&label=Total%20Stars&style=for-the-badge&color=f5c518&query=%24.stars&url=https://api.github-star-counter.workers.dev/user/ahmed-faroukk)
+![Followers](https://img.shields.io/github/followers/ahmed-faroukk?style=for-the-badge&logo=github&label=Followers&color=2ea44f)
+![Profile Views](https://komarev.com/ghpvc/?username=ahmed-faroukk&style=for-the-badge&label=Profile+Views)
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=ahmed-faroukk&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) --> 
-    
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> </p>
+## About Me
 
- <br>
+- Software Engineer with **3+ years** of experience, currently at **Cloud.co**
+- Backend with **Python and Django**
+- Frontend with **Native Android (Kotlin, Java)**, plus Flutter and KMP
+- **Python automation lover**: I enjoy turning repetitive work into scripts and pipelines
+- Creator of [**Builddle**](https://builddle.net), where you build your own store app from a dashboard
+- Master's in Computer Science (in progress)
+- Ask me about **Python, Django, Android, Kotlin and automation**
 
-![Snake animation](https://github.com/ahmed-faroukk/ahmed-faroukk/blob/output/github-contribution-grid-snake.svg)
+## Python Automation
+
+```python
+class Ahmed:
+    loves = ["Python", "Automation", "Clean mobile apps"]
+
+    def daily_routine(self, task):
+        if task.is_repetitive:
+            return "automate it"
+        return "build it"
+```
+
+## Languages and Tools
+
+<div align="center">
+
+![Skills](https://skillicons.dev/icons?i=python,django,kotlin,java,androidstudio,flutter,dart,cpp,git,github&perline=10)
+
+</div>
+
+## GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ahmed-faroukk&show_icons=true&theme=vue&include_all_commits=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmed-faroukk&layout=compact&theme=vue" alt="Top languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=ahmed-faroukk&theme=vue" alt="GitHub streak" />
+
+</div>
+
+## My Contributions
+
+<div align="center">
+
+![Snake animation](https://raw.githubusercontent.com/ahmed-faroukk/ahmed-faroukk/output/github-contribution-grid-snake.svg)
+
+**If you like my work, drop a star on my repos!**
+
+</div>
